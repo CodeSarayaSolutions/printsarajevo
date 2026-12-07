@@ -1,0 +1,11 @@
+Model Information:
+* title:	Cup
+* source:	https://sketchfab.com/3d-models/cup-788b9fc5f03647e5876be287e197304e
+* author:	alex.yefremov (https://sketchfab.com/alex.yefremov)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Cup" (https://sketchfab.com/3d-models/cup-788b9fc5f03647e5876be287e197304e) by alex.yefremov (https://sketchfab.com/alex.yefremov) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

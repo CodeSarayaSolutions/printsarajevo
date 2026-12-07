@@ -1,0 +1,25 @@
+.gift-picker{min-height:100dvh;padding:clamp(1.3rem,6vw,6rem);background:radial-gradient(ellipse at 70% 30%,#301b46 0,transparent 60%),#100e14;color:#fffaf1}
+.gift-picker h1{font-size:clamp(3rem,8vw,7rem);font-weight:800;letter-spacing:-.065em;line-height:.98;margin:clamp(3rem,8vw,7rem) 0 2rem}
+.gift-picker h1 em{font-style:normal;color:#dbff00}
+.gift-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;max-width:75rem}
+.gift-cards>a{display:flex;flex-direction:column;justify-content:space-between;gap:0;padding:0;overflow:hidden;background:linear-gradient(135deg,#302638,#1a1820);border:1px solid #51445b;border-radius:1.4rem;color:inherit;transition:border-color .2s,transform .2s}
+.gift-cards>a:hover,.gift-cards>a:focus-visible{border-color:#dbff00;transform:translateY(-2px)}
+.gift-cards img{display:block;width:100%;height:auto;aspect-ratio:1.8;object-fit:contain;background:radial-gradient(ellipse at 50% 80%,#3e2b4e,#201b27 75%)}
+.gift-cards span{padding:1.05rem 1.25rem;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.gift-studio{color:#f5f1ed;background:radial-gradient(ellipse at 60% 35%,#33233e 0,transparent 62%),#121016}
+.gift-studio .bg-gray-800,.gift-studio .bg-gray-900\/95{background-color:#201c25}
+.gift-studio .bg-gray-900{background-color:#17131d}
+.gift-studio .bg-gray-700{background-color:#38323e}
+.gift-studio .gift-primary,.gift-studio .bg-primary-600,.gift-studio .bg-purple-600{background-color:#dbff00;color:#17131d}
+.gift-studio .gift-primary:hover,.gift-studio .bg-primary-600:hover,.gift-studio .bg-purple-600:hover{background-color:#e6ff57;color:#17131d}
+.gift-studio .text-primary-400,.gift-studio .text-purple-400{color:#dbff00}
+.gift-studio .border-primary-500{border-color:#dbff00}
+.gift-studio input[type=range]{accent-color:#dbff00}
+.gift-studio a:focus-visible,.gift-studio button:focus-visible{outline:2px solid #dcff12;outline-offset:2px}
+.gift-studio .gift-crumb{color:#efe5fe;border-radius:99px;padding:.45rem .7rem;background:#211d28;font-size:.85rem;font-weight:600}
+.gift-studio .gift-draft-code{font-size:.85rem;overflow-wrap:anywhere;text-align:left}
+
+
+body:has(.gift-studio){height:100dvh;display:flex;flex-direction:column}
+body:has(.gift-studio)>.brandnav{flex-shrink:0}
+body .gift-studio{height:auto;flex:1 1 0%;min-height:0}

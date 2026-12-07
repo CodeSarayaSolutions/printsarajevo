@@ -1,0 +1,411 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.3.0",
+    "version": "2.0",
+    "extras": {
+      "author": "Mr-hammer1799 (https://sketchfab.com/Mr-hammer1799)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/hoodie-e2eb952d56d74fe7a28b0f87ec13fa32",
+      "title": "Hoodie"
+    }
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 233562
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 40799,
+      "max": [
+        543.252685546875,
+        1804.2322998046875,
+        167.9395294189453
+      ],
+      "min": [
+        -546.6541137695312,
+        1054.991943359375,
+        -194.71693420410156
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 233562
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 40799,
+      "max": [
+        541.0189208984375,
+        1802.7899169921875,
+        165.4497528076172
+      ],
+      "min": [
+        -544.3685913085938,
+        1055.079345703125,
+        -192.2359161376953
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 40799
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 180000
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 33748
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 33748,
+      "max": [
+        543.3836669921875,
+        1804.6787109375,
+        167.9395294189453
+      ],
+      "min": [
+        -546.754150390625,
+        1053.827880859375,
+        -194.71693420410156
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 33748
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 33748
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 33748
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 33748
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 408979
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 408979,
+      "byteLength": 408947
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 817926,
+      "byteLength": 258793
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/png",
+      "uri": "textures/Cotton_Terry_Cloth_FRONT_1389437_baseColor.png"
+    },
+    {
+      "mimeType": "image/png",
+      "uri": "textures/Cotton_Terry_Cloth_FRONT_1389437_normal.png"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "scene.bin",
+      "byteLength": 1076719
+    }
+  ],
+  "materials": [
+    {
+      "name": "Cotton_Terry_Cloth_FRONT_1389437",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9826311700321614,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    },
+    {
+      "name": "Cotton_Terry_Cloth_BACK_1389437",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9826311700321614,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    },
+    {
+      "name": "Cotton_Terry_Cloth_SIDE_1389437",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9826311700321614,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Hoodie_created_Cotton_Terry_Cloth_FRONT_1389437_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TANGENT": 3,
+            "TEXCOORD_0": 4,
+            "TEXCOORD_1": 5,
+            "TEXCOORD_2": 6
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3,
+                "TEXCOORD_1": 4,
+                "TEXCOORD_2": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hoodie_created_Cotton_Terry_Cloth_BACK_1389437_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 8,
+            "POSITION": 9,
+            "TANGENT": 10,
+            "TEXCOORD_0": 11,
+            "TEXCOORD_1": 12,
+            "TEXCOORD_2": 13
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 7,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3,
+                "TEXCOORD_1": 4,
+                "TEXCOORD_2": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hoodie_created_Cotton_Terry_Cloth_SIDE_1389437_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 15,
+            "POSITION": 16,
+            "TANGENT": 17,
+            "TEXCOORD_0": 18,
+            "TEXCOORD_1": 19,
+            "TEXCOORD_2": 20
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 14,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3,
+                "TEXCOORD_1": 4,
+                "TEXCOORD_2": 5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Sketchfab_model",
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Hoodie_created.fbx",
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "RootNode",
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Hoodie_created",
+      "children": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Hoodie_created_Cotton_Terry_Cloth_FRONT_1389437_0",
+      "mesh": 0
+    },
+    {
+      "name": "Hoodie_created_Cotton_Terry_Cloth_BACK_1389437_0",
+      "mesh": 1
+    },
+    {
+      "name": "Hoodie_created_Cotton_Terry_Cloth_SIDE_1389437_0",
+      "mesh": 2
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}
